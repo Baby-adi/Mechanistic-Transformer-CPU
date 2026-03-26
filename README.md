@@ -145,7 +145,7 @@ See `paper/main.tex` for the full research paper including:
 }
 ```
 
-Direct link: https://doi.org/10.13140/RG.2.2.28061.88805
+Direct link: https://doi.org/10.13140/RG.2.2.28061.88805/1
 
 ## License
 
