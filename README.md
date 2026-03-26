@@ -140,8 +140,8 @@ See `paper/main.tex` for the full research paper including:
   title={Simulating von Neumann Architecture within Transformers:
          A Constructive Proof-of-Concept for Deterministic Neural Execution},
   year={2025},
-  doi={10.13140/RG.2.2.28061.88805},
-  url={https://doi.org/10.13140/RG.2.2.28061.88805}
+  doi={10.13140/RG.2.2.28061.88805/1},
+  url={https://doi.org/10.13140/RG.2.2.28061.88805/1}
 }
 ```
 
